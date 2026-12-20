@@ -1,0 +1,97 @@
+{
+  "vampi_docker_version": 1,
+  "books_by_user": {
+    "name1": [
+      "bookTitle13"
+    ],
+    "name2": [
+      "bookTitle43"
+    ],
+    "admin": [
+      "bookTitle55"
+    ]
+  },
+  "vuln_summary": {
+    "operations_total": 3,
+    "candidates_tested": 11,
+    "requests_sent": 11,
+    "skipped_unsafe": 0,
+    "skipped_no_seed": 0,
+    "findings_total": 4,
+    "findings_by_kind": {
+      "BOLA": 4,
+      "BFLA": 0
+    }
+  },
+  "secure_summary": {
+    "operations_total": 3,
+    "candidates_tested": 11,
+    "requests_sent": 11,
+    "skipped_unsafe": 0,
+    "skipped_no_seed": 0,
+    "findings_total": 0,
+    "findings_by_kind": {
+      "BOLA": 0,
+      "BFLA": 0
+    }
+  },
+  "ground_truth_bola_books": 3,
+  "detected_bola_books": 3,
+  "missing_bola_books": [],
+  "extra_bola_books": [],
+  "vuln_findings": [
+    {
+      "kind": "BOLA",
+      "method": "GET",
+      "path_template": "/books/v1/{book_title}",
+      "path_concrete": "/books/v1/bookTitle13",
+      "tested_as": "name2",
+      "owner": "name1",
+      "confidence": "high",
+      "status": 200,
+      "url": "http://127.0.0.1:5031/books/v1/bookTitle13",
+      "reason": "账号 name2 访问资源 /books/v1/bookTitle13 返回 200",
+      "evidence": "{\"book_title\": \"bookTitle13\", \"owner\": \"name1\", \"secret\": \"secret for bookTitle13\"}"
+    },
+    {
+      "kind": "BOLA",
+      "method": "GET",
+      "path_template": "/books/v1/{book_title}",
+      "path_concrete": "/books/v1/bookTitle43",
+      "tested_as": "name1",
+      "owner": "name2",
+      "confidence": "high",
+      "status": 200,
+      "url": "http://127.0.0.1:5031/books/v1/bookTitle43",
+      "reason": "账号 name1 访问资源 /books/v1/bookTitle43 返回 200",
+      "evidence": "{\"book_title\": \"bookTitle43\", \"owner\": \"name2\", \"secret\": \"secret for bookTitle43\"}"
+    },
+    {
+      "kind": "BOLA",
+      "method": "GET",
+      "path_template": "/books/v1/{book_title}",
+      "path_concrete": "/books/v1/bookTitle55",
+      "tested_as": "name1",
+      "owner": "admin",
+      "confidence": "high",
+      "status": 200,
+      "url": "http://127.0.0.1:5031/books/v1/bookTitle55",
+      "reason": "账号 name1 访问资源 /books/v1/bookTitle55 返回 200",
+      "evidence": "{\"book_title\": \"bookTitle55\", \"owner\": \"admin\", \"secret\": \"secret for bookTitle55\"}"
+    },
+    {
+      "kind": "BOLA",
+      "method": "GET",
+      "path_template": "/books/v1/{book_title}",
+      "path_concrete": "/books/v1/bookTitle55",
+      "tested_as": "name2",
+      "owner": "admin",
+      "confidence": "high",
+      "status": 200,
+      "url": "http://127.0.0.1:5031/books/v1/bookTitle55",
+      "reason": "账号 name2 访问资源 /books/v1/bookTitle55 返回 200",
+      "evidence": "{\"book_title\": \"bookTitle55\", \"owner\": \"admin\", \"secret\": \"secret for bookTitle55\"}"
+    }
+  ],
+  "secure_false_positives": 0
+}

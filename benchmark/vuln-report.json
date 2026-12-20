@@ -1,0 +1,81 @@
+{
+  "summary": {
+    "operations_total": 7,
+    "candidates_tested": 17,
+    "requests_sent": 17,
+    "skipped_unsafe": 0,
+    "skipped_no_seed": 0,
+    "findings_total": 5,
+    "findings_by_kind": {
+      "BOLA": 3,
+      "BFLA": 2
+    }
+  },
+  "findings": [
+    {
+      "kind": "BOLA",
+      "method": "GET",
+      "path_template": "/api/v1/books/{book_id}",
+      "path_concrete": "/api/v1/books/bk-alice-1001",
+      "tested_as": "bob",
+      "owner": "alice",
+      "confidence": "high",
+      "status": 200,
+      "url": "http://127.0.0.1:8765/api/v1/books/bk-alice-1001",
+      "reason": "账号 bob 访问资源 /api/v1/books/bk-alice-1001 返回 200",
+      "evidence": "{\"id\":\"bk-alice-1001\",\"owner\":\"alice\",\"secret\":\"alice-secret\",\"title\":\"Designing Data-Intensive Applications\"}\n"
+    },
+    {
+      "kind": "BOLA",
+      "method": "GET",
+      "path_template": "/api/v1/books/{book_id}",
+      "path_concrete": "/api/v1/books/bk-alice-1002",
+      "tested_as": "bob",
+      "owner": "alice",
+      "confidence": "high",
+      "status": 200,
+      "url": "http://127.0.0.1:8765/api/v1/books/bk-alice-1002",
+      "reason": "账号 bob 访问资源 /api/v1/books/bk-alice-1002 返回 200",
+      "evidence": "{\"id\":\"bk-alice-1002\",\"owner\":\"alice\",\"secret\":\"alice-secret-2\",\"title\":\"The Web Application Hacker's Handbook\"}\n"
+    },
+    {
+      "kind": "BOLA",
+      "method": "GET",
+      "path_template": "/api/v1/reports/{report_id}",
+      "path_concrete": "/api/v1/reports/rp-1001",
+      "tested_as": "bob",
+      "owner": "alice",
+      "confidence": "high",
+      "status": 200,
+      "url": "http://127.0.0.1:8765/api/v1/reports/rp-1001",
+      "reason": "账号 bob 访问资源 /api/v1/reports/rp-1001 返回 200",
+      "evidence": "{\"book\":\"bk-alice-1001\",\"id\":\"rp-1001\",\"note\":\"alice report\",\"owner\":\"alice\",\"summary\":\"notes\"}\n"
+    },
+    {
+      "kind": "BFLA",
+      "method": "GET",
+      "path_template": "/api/v1/admin/stats",
+      "path_concrete": "/api/v1/admin/stats",
+      "tested_as": "alice",
+      "owner": "admin",
+      "confidence": "high",
+      "status": 200,
+      "url": "http://127.0.0.1:8765/api/v1/admin/stats",
+      "reason": "非管理员 alice 访问管理接口返回 200",
+      "evidence": "{\"active_today\":4,\"total_books\":4,\"total_users\":4}\n"
+    },
+    {
+      "kind": "BFLA",
+      "method": "GET",
+      "path_template": "/api/v1/admin/stats",
+      "path_concrete": "/api/v1/admin/stats",
+      "tested_as": "bob",
+      "owner": "admin",
+      "confidence": "high",
+      "status": 200,
+      "url": "http://127.0.0.1:8765/api/v1/admin/stats",
+      "reason": "非管理员 bob 访问管理接口返回 200",
+      "evidence": "{\"active_today\":4,\"total_books\":4,\"total_users\":4}\n"
+    }
+  ]
+}

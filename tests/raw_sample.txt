@@ -1,0 +1,4 @@
+GET /api/v1/books/bk-alice-1001 HTTP/1.1
+Host: localhost
+X-Token: alice-token
+

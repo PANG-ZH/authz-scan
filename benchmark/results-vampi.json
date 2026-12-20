@@ -1,0 +1,34 @@
+{
+  "vuln_summary": {
+    "operations_total": 3,
+    "candidates_tested": 11,
+    "requests_sent": 11,
+    "skipped_unsafe": 0,
+    "skipped_no_seed": 0,
+    "findings_total": 4,
+    "findings_by_kind": {
+      "BOLA": 4,
+      "BFLA": 0
+    }
+  },
+  "secure_summary": {
+    "operations_total": 3,
+    "candidates_tested": 11,
+    "requests_sent": 11,
+    "skipped_unsafe": 0,
+    "skipped_no_seed": 0,
+    "findings_total": 0,
+    "findings_by_kind": {
+      "BOLA": 0,
+      "BFLA": 0
+    }
+  },
+  "vampi_vuln_bola_findings": 4,
+  "vampi_vuln_bola_resources": [
+    "/books/v1/bookTitle65",
+    "/books/v1/bookTitle75",
+    "/books/v1/bookTitle86"
+  ],
+  "vampi_secure_findings": 0,
+  "vampi_secure_findings_detail": []
+}

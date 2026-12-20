@@ -1,0 +1,34 @@
+{
+  "vuln": {
+    "operations_total": 7,
+    "candidates_tested": 17,
+    "requests_sent": 17,
+    "skipped_unsafe": 0,
+    "skipped_no_seed": 0,
+    "findings_total": 5,
+    "findings_by_kind": {
+      "BOLA": 3,
+      "BFLA": 2
+    }
+  },
+  "secure": {
+    "operations_total": 7,
+    "candidates_tested": 17,
+    "requests_sent": 17,
+    "skipped_unsafe": 0,
+    "skipped_no_seed": 0,
+    "findings_total": 0,
+    "findings_by_kind": {
+      "BOLA": 0,
+      "BFLA": 0
+    }
+  },
+  "ground_truth_bola_resources": 3,
+  "ground_truth_bola_detected": 3,
+  "ground_truth_bola_endpoints": 2,
+  "ground_truth_bola_endpoints_detected": 2,
+  "ground_truth_bfla_endpoints": 1,
+  "ground_truth_bfla_detected": 1,
+  "vuln_findings_total": 5,
+  "secure_false_positives": 0
+}

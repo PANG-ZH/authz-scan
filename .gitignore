@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+vampi-accounts.json
+vampi-docker-accounts.json
+vampi-docker-secure-accounts.json
+vampi-vuln-report.json
+vampi-secure-report.json
+vampi-docker-vuln-report.json
+vampi-docker-secure-report.json

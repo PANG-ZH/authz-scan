@@ -1,0 +1,1 @@
+[{"name": "alice", "role": "user", "headers": {"X-Token": "alice-token"}}, {"name": "bob", "role": "user", "headers": {"X-Token": "bob-token"}}, {"name": "admin", "role": "admin", "headers": {"X-Token": "admin-token"}}]

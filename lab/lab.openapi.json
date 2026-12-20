@@ -1,0 +1,52 @@
+{
+  "openapi": "3.0.3",
+  "info": {"title": "authz-scan lab API", "version": "0.1.0"},
+  "servers": [{"url": "/"}],
+  "paths": {
+    "/api/v1/books": {
+      "get": {"operationId": "list_my_books", "responses": {"200": {"description": "ok"}}}
+    },
+    "/api/v1/books/{book_id}": {
+      "get": {
+        "operationId": "get_book",
+        "parameters": [
+          {"name": "book_id", "in": "path", "required": true, "schema": {"type": "string"}, "example": "bk-alice-1001"}
+        ],
+        "responses": {"200": {"description": "ok"}}
+      }
+    },
+    "/api/v1/reports": {
+      "get": {"operationId": "list_my_reports", "responses": {"200": {"description": "ok"}}}
+    },
+    "/api/v1/reports/{report_id}": {
+      "get": {
+        "operationId": "get_report",
+        "parameters": [
+          {"name": "report_id", "in": "path", "required": true, "schema": {"type": "string"}, "example": "rp-2001"}
+        ],
+        "responses": {"200": {"description": "ok"}}
+      }
+    },
+    "/api/v1/admin/stats": {
+      "get": {
+        "operationId": "admin_stats",
+        "x-required-role": "admin",
+        "responses": {"200": {"description": "ok"}}
+      }
+    },
+    "/api/v1/admin/audit": {
+      "get": {
+        "operationId": "admin_audit",
+        "x-required-role": "admin",
+        "responses": {"200": {"description": "ok"}}
+      }
+    },
+    "/api/v1/public/books": {
+      "get": {
+        "operationId": "public_books",
+        "x-public": true,
+        "responses": {"200": {"description": "ok"}}
+      }
+    }
+  }
+}

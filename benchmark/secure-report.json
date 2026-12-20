@@ -1,0 +1,15 @@
+{
+  "summary": {
+    "operations_total": 7,
+    "candidates_tested": 17,
+    "requests_sent": 17,
+    "skipped_unsafe": 0,
+    "skipped_no_seed": 0,
+    "findings_total": 0,
+    "findings_by_kind": {
+      "BOLA": 0,
+      "BFLA": 0
+    }
+  },
+  "findings": []
+}
